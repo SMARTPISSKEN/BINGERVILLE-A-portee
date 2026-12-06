@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À portée · Annonces locales de Bingerville</title>
+  <meta name="description" content="À portée : petites annonces locales de Bingerville. Emplois, aide à domicile, services et logements en location. Consultation gratuite.">
+  <meta name="theme-color" content="#1f5a3d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23e07b39%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2720%27 text-anchor=%27middle%27 fill=%27white%27 font-family=%27Arial%27%3E%C3%80%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <div class="demo-banner" role="note">
+    <strong>Version de démonstration.</strong> Les annonces marquées « Démo » sont fictives. Rien n'est envoyé sur Internet : tout reste sur cet appareil. Aucun paiement n'est possible.
+  </div>
+
+  <header class="topbar">
+    <a href="#/" class="brand" aria-label="À portée, accueil">
+      <span class="brand-mark" aria-hidden="true">À</span>
+      <span>À portée <small>Bingerville</small></span>
+    </a>
+    <nav class="topnav" aria-label="Navigation principale">
+      <a href="#/annonces">Annonces</a>
+      <a href="#/favoris">Favoris</a>
+      <a href="#/mes-annonces">Mes annonces</a>
+      <a href="#/compte" id="nav-account">Se connecter</a>
+      <a href="#/deposer" class="btn btn-accent btn-sm">Déposer</a>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="footer">
+    <p><strong>À portée</strong> est un service de mise en relation. Il ne garantit ni un emploi, ni un logement, ni la fiabilité d'une annonce.</p>
+    <p class="footer-links">
+      <a href="#/comment-ca-marche">Comment ça marche</a>
+      <a href="#/securite">Conseils de sécurité</a>
+      <a href="#/confidentialite">Confidentialité</a>
+      <a href="#/conditions">Conditions d'utilisation</a>
+      <a href="#/moderation">Espace modérateur</a>
+    </p>
+  </footer>
+
+  <nav class="bottomnav" aria-label="Navigation mobile">
+    <a href="#/" data-tab="accueil"><span aria-hidden="true">⌂</span>Accueil</a>
+    <a href="#/annonces" data-tab="annonces"><span aria-hidden="true">⌕</span>Chercher</a>
+    <a href="#/deposer" data-tab="deposer"><span aria-hidden="true">＋</span>Déposer</a>
+    <a href="#/favoris" data-tab="favoris"><span aria-hidden="true">♡</span>Favoris</a>
+    <a href="#/compte" data-tab="compte"><span aria-hidden="true">☺</span>Compte</a>
+  </nav>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
